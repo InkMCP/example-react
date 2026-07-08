@@ -14,7 +14,7 @@ export default function App() {
           </svg>
         </div>
         <h1>React + Vite</h1>
-        <p className="subtitle">Deployed with <a href="https://ml.ink" target="_blank" rel="noopener noreferrer">Ink</a></p>
+        <p className="subtitle">Deployed with <a href="https://deployink.com" target="_blank" rel="noopener noreferrer">Ink</a></p>
       </header>
 
       <main>
@@ -28,7 +28,7 @@ export default function App() {
         <div className="links">
           <a href="https://react.dev" target="_blank" rel="noopener noreferrer">React Docs</a>
           <a href="https://vite.dev" target="_blank" rel="noopener noreferrer">Vite Docs</a>
-          <a href="https://docs.ml.ink" target="_blank" rel="noopener noreferrer">Ink Docs</a>
+          <a href="https://docs.deployink.com" target="_blank" rel="noopener noreferrer">Ink Docs</a>
         </div>
       </main>
     </div>
